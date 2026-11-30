@@ -1,5 +1,16 @@
 [
   {
+    "id": "ashby_1password_89f1ecd1-0bcd-4cbf-aaf9-337e0c0568e1",
+    "title": "Senior GTM Program Manager",
+    "location": "Remote (United States | Canada)",
+    "url": "https://jobs.ashbyhq.com/1password/89f1ecd1-0bcd-4cbf-aaf9-337e0c0568e1",
+    "posted_date": "2026-11-30",
+    "company": "1Password",
+    "tier": "Strong",
+    "remote": true,
+    "first_seen": "2026-11-30"
+  },
+  {
     "id": "ashby_cohere_d24de9b2-35b6-456a-843e-a9e01d2facf2",
     "title": "Technical Program Manager, Model Delivery",
     "location": "Remote - Toronto",
@@ -759,17 +770,6 @@
     "first_seen": "2026-11-06"
   },
   {
-    "id": "greenhouse_gomotive_8859354002",
-    "title": "Senior Manager, GTM Operations",
-    "location": "United States - Remote",
-    "url": "https://job-boards.greenhouse.io/gomotive/jobs/8859354002",
-    "posted_date": "2026-10-08",
-    "company": "Motive",
-    "tier": "Moderate",
-    "remote": true,
-    "first_seen": "2026-10-13"
-  },
-  {
     "id": "greenhouse_doordashusa_8262794",
     "title": "Senior Manager, Sales Compliance - Strategy & Operations",
     "location": "San Francisco, CA; New York, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington, DC; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA",
@@ -867,17 +867,6 @@
     "tier": "Strong",
     "remote": true,
     "first_seen": "2026-11-03"
-  },
-  {
-    "id": "greenhouse_stripe_8209633",
-    "title": "Program Manager, Deal Operations",
-    "location": "US-Remote",
-    "url": "https://stripe.com/jobs/search?gh_jid=8209633",
-    "posted_date": "2026-09-25",
-    "company": "Stripe",
-    "tier": "Strong",
-    "remote": true,
-    "first_seen": "2026-09-29"
   },
   {
     "id": "greenhouse_databricks_8831555002",
