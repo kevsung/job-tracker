@@ -330,17 +330,6 @@
     "first_seen": "2026-11-10"
   },
   {
-    "id": "greenhouse_dropbox_8356674",
-    "title": "GTM Program Manager",
-    "location": "Remote - US: Select locations",
-    "url": "https://jobs.dropbox.com/listing/8356674?gh_jid=8356674",
-    "posted_date": "2026-11-10",
-    "company": "Dropbox",
-    "tier": "Weak",
-    "remote": true,
-    "first_seen": "2026-11-13"
-  },
-  {
     "id": "greenhouse_stripe_8315943",
     "title": "Product Operations Manager",
     "location": "US Remote",
@@ -1010,16 +999,5 @@
     "tier": "Weak",
     "remote": true,
     "first_seen": "2026-11-04"
-  },
-  {
-    "id": "greenhouse_doordashusa_8162204",
-    "title": "Associate Manager, Strategy & Operations",
-    "location": "San Francisco, CA; New York, NY; Seattle, WA; Miami, FL; Los Angeles, CA; Denver, CO; Washington D.C.; Tempe, AZ; Chicago, IL; Austin, TX",
-    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8162204",
-    "posted_date": "2026-09-01",
-    "company": "DoorDash",
-    "tier": "Strong",
-    "remote": false,
-    "first_seen": "2026-10-16"
   }
 ]
