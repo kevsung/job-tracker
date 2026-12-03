@@ -1,8 +1,8 @@
 name: Scrape Daily (Strong + Moderate)
 
 on:
-  schedule:
-    - cron: '0 7,19 * * *'  # 07:00 UTC = 3 AM EDT, 19:00 UTC = 3 PM EDT daily
+  # schedule:  # autoscrape disabled
+  #   - cron: '0 7,19 * * *'  # 07:00 UTC = 3 AM EDT, 19:00 UTC = 3 PM EDT daily
   workflow_dispatch:
 
 jobs:
